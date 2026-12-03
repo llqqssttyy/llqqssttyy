@@ -11,3 +11,8 @@
 월급쟁이부자들 | 2025.02 - 2025.11
 우아한테크코스 6기(FE) | 2024.02 - 2024.11
 상명대학교 산학협력단 - NCSOFT 연구 과제 | 2023.03 - 2023.05
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/llqqssttyy/5ccc3a65734f2849fa3c3fc6fd8f2857/raw/card-dark.svg">
+  <img alt="tokenfire: Lv.4 Hearthlight, 8,409,929,958 tokens burned" src="https://gist.githubusercontent.com/llqqssttyy/5ccc3a65734f2849fa3c3fc6fd8f2857/raw/card-light.svg">
+</picture>
